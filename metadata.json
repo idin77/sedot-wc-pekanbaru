@@ -1,0 +1,6 @@
+{
+  "name": "Sedot WC Mitra Bersih",
+  "description": "Website penyedia layanan sedot WC dan saluran mampet 24 jam.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
